@@ -18,7 +18,7 @@
       "useSlider": true
     },
     "extraGui.DurabilitySize": {
-      "value": 1.0,
+      "value": 2.0,
       "useSlider": true
     },
     "extraGui.DurabilityColor": {
@@ -57,7 +57,7 @@
       "useSlider": true
     },
     "extraGui.InfoSize": {
-      "value": 0.5,
+      "value": 1.2137931353059308,
       "useSlider": true
     },
     "extraGui.infoColor": {
