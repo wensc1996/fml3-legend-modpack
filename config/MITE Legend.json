@@ -1,0 +1,16 @@
+{
+  "魂环渲染": {
+    "mite_legend.showSelfSoulRings": {
+      "value": true,
+      "comment": "mite_legend.showSelfSoulRings.comment"
+    },
+    "mite_legend.showPlayerSoulRings": {
+      "value": true,
+      "comment": "mite_legend.showPlayerSoulRings.comment"
+    },
+    "mite_legend.showMobSoulRings": {
+      "value": true,
+      "comment": "mite_legend.showMobSoulRings.comment"
+    }
+  }
+}
